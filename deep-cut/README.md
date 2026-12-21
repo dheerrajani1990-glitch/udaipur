@@ -25,7 +25,7 @@ npm run preview    # serve dist/ locally
 | `?date=2026-12-22` | Pretend today is that date, to try upcoming puzzles. Results are saved under that date, so use a private window if you don't want it in your stats. |
 | `?speed=10` | Makes every timer 10× faster (max 50×). It can only speed timers up, so it gives no advantage. |
 
-Combine them, for example `/?date=2026-12-22&speed=10#/play/cricket`.
+Combine them, for example `/?date=2026-12-22&speed=10#play-cricket`.
 
 ## Deploy
 

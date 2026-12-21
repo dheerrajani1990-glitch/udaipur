@@ -41,7 +41,7 @@ export function renderHome(root, { today }) {
           ? '<span class="dive-cta">Resume →</span>'
           : '<span class="dive-cta">Dive in →</span>';
       return `
-        <a class="dive-card${done ? ' is-done' : ''}" href="#/${done ? 'results' : 'play'}/${esc(c.id)}" style="--accent:${esc(c.accent)}">
+        <a class="dive-card${done ? ' is-done' : ''}" href="#${done ? 'results' : 'play'}-${esc(c.id)}" style="--accent:${esc(c.accent)}">
           <span class="dive-emoji" aria-hidden="true">${esc(c.emoji)}</span>
           <span class="dive-body">
             <span class="dive-name">${esc(c.name)} <small>#${diveNumber(c.id, today)}</small></span>
@@ -63,7 +63,7 @@ export function renderHome(root, { today }) {
       <p class="home-pitch">Everyone knows the obvious answer. <b>Name the one nobody else would.</b></p>
       <div class="date-pill">${esc(prettyDate(today))} · Today’s dives</div>
       <nav class="dives" aria-label="Pick a dive">${cards || '<p class="empty">No puzzles found in /data yet.</p>'}</nav>
-      <a class="btn ghost wide" href="#/practice">🎯 Practice past dives</a>
+      <a class="btn ghost wide" href="#practice">🎯 Practice past dives</a>
       <p class="next-dive">New dives in <b class="mono countdown"></b></p>
     </section>`),
   );
@@ -84,7 +84,7 @@ export function renderPractice(root, { today }) {
             .map((d) => {
               const best = getPracticeBest(c.id, d);
               const daily = getDailyResult(c.id, d);
-              return `<a class="practice-item" href="#/practice/${esc(c.id)}/${d}">
+              return `<a class="practice-item" href="#practice-${esc(c.id)}-${d}">
                 <span><b>#${diveNumber(c.id, d)}</b> ${esc(prettyDate(d))}</span>
                 <span class="muted">${daily ? `Daily ${daily.score}` : ''}${daily && best != null ? ' · ' : ''}${best != null ? `Practice best ${best}` : ''}${!daily && best == null ? 'Unplayed' : ''}</span>
               </a>`;
@@ -102,7 +102,7 @@ export function renderPractice(root, { today }) {
     el(`
     <section class="practice screen">
       <header class="sub-top">
-        <a class="icon-btn" href="#/" aria-label="Back home">←</a>
+        <a class="icon-btn" href="#" aria-label="Back home">←</a>
         <h2>Practice</h2>
         <span></span>
       </header>
@@ -159,7 +159,7 @@ export async function renderResults(root, { category, date, result, practice, fr
     el(`
     <section class="results screen" style="--accent:${esc(category.accent)}">
       <header class="sub-top">
-        <a class="icon-btn" href="#/${practice ? 'practice' : ''}" aria-label="Back">←</a>
+        <a class="icon-btn" href="#${practice ? 'practice' : ''}" aria-label="Back">←</a>
         <span class="chip">${esc(category.emoji)} ${esc(category.name)} #${number}${practice ? ' · Practice' : ''}</span>
         <span></span>
       </header>
@@ -182,8 +182,8 @@ export async function renderResults(root, { category, date, result, practice, fr
         <span class="muted small">until the next ${esc(category.name)} dive</span>
       </div>
       <div class="share-row">
-        <a class="btn ghost" href="#/">Home</a>
-        <a class="btn ghost" href="#/practice">Practice</a>
+        <a class="btn ghost" href="#">Home</a>
+        <a class="btn ghost" href="#practice">Practice</a>
       </div>
     </section>`),
   );

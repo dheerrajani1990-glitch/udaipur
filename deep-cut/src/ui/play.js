@@ -23,6 +23,26 @@ const HIT_COPY = {
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
 
 /**
+ * In-page yes/no dialog (window.confirm is blocked in sandboxed embeds and
+ * looks out of place anyway). Resolves true when the player confirms.
+ */
+function confirmDialog(message, yes = 'Leave', no = 'Keep playing') {
+  return new Promise((resolve) => {
+    const dlg = el(`<dialog class="help confirm"><form method="dialog">
+        <p class="confirm-text"></p>
+        <div class="share-row"><button class="btn ghost" value="no">${esc(no)}</button><button class="btn primary" value="yes">${esc(yes)}</button></div>
+      </form></dialog>`);
+    dlg.querySelector('.confirm-text').textContent = message;
+    document.body.appendChild(dlg);
+    dlg.addEventListener('close', () => {
+      resolve(dlg.returnValue === 'yes');
+      dlg.remove();
+    });
+    dlg.showModal();
+  });
+}
+
+/**
  * Speed multiplier for testing (`?speed=10` makes rounds 10× shorter).
  * Only speeds up, so it can't be used to buy extra time.
  */
@@ -368,7 +388,7 @@ export function mountPlay(root, { category, puzzle, date, number, practice, resu
     const msg = practice
       ? 'Leave this practice dive?'
       : 'Leave this dive? Your progress is saved, but the current prompt will count as finished.';
-    if (confirm(msg)) onQuit();
+    confirmDialog(msg).then((ok) => ok && onQuit());
   });
 
   // ---------- go ----------

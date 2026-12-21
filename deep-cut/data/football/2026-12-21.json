@@ -1,0 +1,135 @@
+{
+  "category": "football",
+  "date": "2026-12-21",
+  "prompts": [
+    {
+      "text": "Name a club Cristiano Ronaldo has played for (senior)",
+      "ignore": ["fc", "the"],
+      "answers": [
+        {"name": "Real Madrid", "aliases": ["real", "madrid"], "tier": "common"},
+        {"name": "Manchester United", "aliases": ["man united", "man utd", "man u"], "tier": "common"},
+        {"name": "Juventus", "aliases": ["juve"], "tier": "uncommon"},
+        {"name": "Al Nassr", "aliases": ["alnassr"], "tier": "rare"},
+        {"name": "Sporting CP", "aliases": ["sporting", "sporting lisbon", "sporting clube de portugal"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a club Zlatan Ibrahimović played for",
+      "ignore": ["fc", "the"],
+      "answers": [
+        {"name": "Paris Saint-Germain", "aliases": ["psg", "paris"], "tier": "common"},
+        {"name": "Manchester United", "aliases": ["man united", "man utd", "man u"], "tier": "common"},
+        {"name": "AC Milan", "aliases": ["milan"], "tier": "common"},
+        {"name": "Barcelona", "aliases": ["barca"], "tier": "common"},
+        {"name": "Juventus", "aliases": ["juve"], "tier": "uncommon"},
+        {"name": "Inter Milan", "aliases": ["inter", "internazionale"], "tier": "uncommon"},
+        {"name": "Ajax", "aliases": ["ajax amsterdam"], "tier": "rare"},
+        {"name": "LA Galaxy", "aliases": ["galaxy", "los angeles galaxy"], "tier": "rare"},
+        {"name": "Malmo FF", "aliases": ["malmo"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a club in the 2025–26 Bundesliga",
+      "ignore": ["fc", "the", "1", "vfb", "vfl", "sc", "tsg", "sv", "fsv"],
+      "answers": [
+        {"name": "Bayern Munich", "aliases": ["bayern", "bayern munchen"], "tier": "common"},
+        {"name": "Borussia Dortmund", "aliases": ["dortmund", "bvb"], "tier": "common"},
+        {"name": "Bayer Leverkusen", "aliases": ["leverkusen", "bayer 04"], "tier": "uncommon"},
+        {"name": "RB Leipzig", "aliases": ["leipzig", "rasenballsport leipzig"], "tier": "uncommon"},
+        {"name": "Eintracht Frankfurt", "aliases": ["frankfurt", "eintracht"], "tier": "uncommon"},
+        {"name": "Borussia Monchengladbach", "aliases": ["monchengladbach", "gladbach", "bmg"], "tier": "uncommon"},
+        {"name": "Stuttgart", "aliases": ["vfb stuttgart"], "tier": "uncommon"},
+        {"name": "Wolfsburg", "aliases": ["vfl wolfsburg"], "tier": "rare"},
+        {"name": "Werder Bremen", "aliases": ["bremen", "werder"], "tier": "rare"},
+        {"name": "Hamburger SV", "aliases": ["hamburg", "hsv"], "tier": "rare"},
+        {"name": "Koln", "aliases": ["cologne", "fc koln", "1 fc koln", "koeln"], "tier": "rare"},
+        {"name": "Union Berlin", "aliases": ["union", "1 fc union berlin"], "tier": "rare"},
+        {"name": "Hoffenheim", "aliases": ["tsg hoffenheim"], "tier": "rare"},
+        {"name": "Freiburg", "aliases": ["sc freiburg"], "tier": "deepcut"},
+        {"name": "Mainz 05", "aliases": ["mainz", "fsv mainz"], "tier": "deepcut"},
+        {"name": "Augsburg", "aliases": ["fc augsburg"], "tier": "deepcut"},
+        {"name": "St. Pauli", "aliases": ["sankt pauli", "fc st pauli"], "tier": "deepcut"},
+        {"name": "Heidenheim", "aliases": ["1 fc heidenheim"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a player who scored in a men's World Cup final (1998–2022)",
+      "answers": [
+        {"name": "Lionel Messi", "aliases": ["leo messi", "messi"], "tier": "common"},
+        {"name": "Kylian Mbappe", "aliases": ["mbappe"], "tier": "common"},
+        {"name": "Zinedine Zidane", "aliases": ["zizou", "zidane"], "tier": "common"},
+        {"name": "Andres Iniesta", "aliases": ["iniesta"], "tier": "uncommon"},
+        {"name": "Mario Gotze", "aliases": ["goetze", "gotze"], "tier": "uncommon"},
+        {"name": "Angel Di Maria", "aliases": ["di maria", "fideo", "maria"], "tier": "uncommon"},
+        {"name": "Ronaldo Nazario", "aliases": ["ronaldo", "r9", "brazilian ronaldo", "nazario"], "tier": "uncommon"},
+        {"name": "Antoine Griezmann", "aliases": ["griezmann"], "tier": "rare"},
+        {"name": "Paul Pogba", "aliases": ["pogba"], "tier": "rare"},
+        {"name": "Marco Materazzi", "aliases": ["materazzi"], "tier": "rare"},
+        {"name": "Ivan Perisic", "aliases": ["perisic"], "tier": "deepcut"},
+        {"name": "Mario Mandzukic", "aliases": ["mandzukic"], "tier": "deepcut"},
+        {"name": "Emmanuel Petit", "aliases": ["manu petit", "petit"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a club that has played in the Indian Super League",
+      "ignore": ["fc", "the"],
+      "answers": [
+        {"name": "Kerala Blasters", "aliases": ["blasters", "kbfc", "kerala"], "tier": "common"},
+        {"name": "Mohun Bagan Super Giant", "aliases": ["mohun bagan", "atk mohun bagan", "mbsg", "mohun bagan sg", "bagan"], "tier": "common"},
+        {"name": "East Bengal", "aliases": ["eb", "sc east bengal", "emami east bengal"], "tier": "common"},
+        {"name": "Bengaluru FC", "aliases": ["bengaluru", "bfc", "bangalore"], "tier": "common"},
+        {"name": "Mumbai City", "aliases": ["mumbai", "mcfc", "mumbai city fc"], "tier": "uncommon"},
+        {"name": "FC Goa", "aliases": ["goa", "gaurs"], "tier": "uncommon"},
+        {"name": "Chennaiyin", "aliases": ["chennaiyin fc", "chennai", "cfc"], "tier": "uncommon"},
+        {"name": "Jamshedpur", "aliases": ["jamshedpur fc", "jfc"], "tier": "rare"},
+        {"name": "NorthEast United", "aliases": ["north east united", "northeast", "neufc"], "tier": "rare"},
+        {"name": "Hyderabad FC", "aliases": ["hyderabad", "hfc"], "tier": "rare"},
+        {"name": "ATK", "aliases": ["atletico de kolkata", "atk fc"], "tier": "rare"},
+        {"name": "Odisha FC", "aliases": ["odisha"], "tier": "deepcut"},
+        {"name": "Punjab FC", "aliases": ["punjab", "roundglass punjab"], "tier": "deepcut"},
+        {"name": "Mohammedan SC", "aliases": ["mohammedan", "mohammedan sporting"], "tier": "deepcut"},
+        {"name": "Delhi Dynamos", "aliases": ["delhi dynamos fc", "delhi"], "tier": "deepcut"},
+        {"name": "FC Pune City", "aliases": ["pune city", "pune"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a country that has won the men's Euros",
+      "answers": [
+        {"name": "Spain", "aliases": ["espana"], "tier": "common"},
+        {"name": "Germany", "aliases": ["west germany"], "tier": "common"},
+        {"name": "France", "aliases": [], "tier": "common"},
+        {"name": "Italy", "aliases": ["italia"], "tier": "common"},
+        {"name": "Portugal", "aliases": [], "tier": "common"},
+        {"name": "Netherlands", "aliases": ["holland"], "tier": "uncommon"},
+        {"name": "Greece", "aliases": [], "tier": "uncommon"},
+        {"name": "Denmark", "aliases": [], "tier": "rare"},
+        {"name": "Czechoslovakia", "aliases": [], "tier": "deepcut"},
+        {"name": "Soviet Union", "aliases": ["ussr", "soviet"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a stadium that hosted a Champions League final (2000–2025)",
+      "ignore": ["stadium", "stadio", "estadio", "stade", "the"],
+      "answers": [
+        {"name": "Wembley", "aliases": ["wembley stadium", "new wembley"], "tier": "common"},
+        {"name": "Santiago Bernabeu", "aliases": ["bernabeu"], "tier": "common"},
+        {"name": "San Siro", "aliases": ["giuseppe meazza", "meazza"], "tier": "common"},
+        {"name": "Stade de France", "aliases": ["saint denis"], "tier": "common"},
+        {"name": "Allianz Arena", "aliases": ["allianz", "fussball arena munchen"], "tier": "uncommon"},
+        {"name": "Old Trafford", "aliases": [], "tier": "uncommon"},
+        {"name": "Metropolitano", "aliases": ["wanda metropolitano", "civitas metropolitano", "riyadh air metropolitano"], "tier": "uncommon"},
+        {"name": "Estadio da Luz", "aliases": ["da luz", "luz", "benfica stadium"], "tier": "uncommon"},
+        {"name": "Luzhniki", "aliases": [], "tier": "uncommon"},
+        {"name": "Ataturk Olympic Stadium", "aliases": ["ataturk", "ataturk olimpiyat"], "tier": "rare"},
+        {"name": "Olympiastadion Berlin", "aliases": ["olympiastadion", "berlin olympic stadium", "olympic stadium berlin"], "tier": "rare"},
+        {"name": "Stadio Olimpico", "aliases": ["olimpico", "rome olympic stadium"], "tier": "rare"},
+        {"name": "Millennium Stadium", "aliases": ["principality stadium", "millennium", "cardiff"], "tier": "rare"},
+        {"name": "Estadio do Dragao", "aliases": ["dragao", "do dragao"], "tier": "rare"},
+        {"name": "Arena AufSchalke", "aliases": ["veltins arena", "aufschalke", "gelsenkirchen"], "tier": "deepcut"},
+        {"name": "Athens Olympic Stadium", "aliases": ["oaka", "spyros louis"], "tier": "deepcut"},
+        {"name": "Olimpiyskiy", "aliases": ["olimpiyskiy national sports complex", "nsc olimpiyskiy", "kyiv olympic stadium", "kyiv"], "tier": "deepcut"},
+        {"name": "Hampden Park", "aliases": ["hampden"], "tier": "legendary"}
+      ]
+    }
+  ]
+}

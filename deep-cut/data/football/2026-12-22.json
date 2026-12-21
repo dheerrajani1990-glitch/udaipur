@@ -1,0 +1,146 @@
+{
+  "category": "football",
+  "date": "2026-12-22",
+  "prompts": [
+    {
+      "text": "Name a country that played in a men's World Cup final (1930–2022)",
+      "answers": [
+        {"name": "Argentina", "aliases": [], "tier": "common"},
+        {"name": "France", "aliases": [], "tier": "common"},
+        {"name": "Brazil", "aliases": ["brasil"], "tier": "common"},
+        {"name": "Germany", "aliases": ["west germany"], "tier": "common"},
+        {"name": "Italy", "aliases": ["italia"], "tier": "uncommon"},
+        {"name": "Spain", "aliases": [], "tier": "uncommon"},
+        {"name": "Netherlands", "aliases": ["holland"], "tier": "uncommon"},
+        {"name": "Croatia", "aliases": ["hrvatska"], "tier": "uncommon"},
+        {"name": "England", "aliases": [], "tier": "rare"},
+        {"name": "Uruguay", "aliases": [], "tier": "rare"},
+        {"name": "Sweden", "aliases": [], "tier": "deepcut"},
+        {"name": "Czechoslovakia", "aliases": [], "tier": "deepcut"},
+        {"name": "Hungary", "aliases": [], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a manager who won the Premier League (1993–2025)",
+      "answers": [
+        {"name": "Alex Ferguson", "aliases": ["sir alex ferguson", "fergie", "sir alex", "ferguson"], "tier": "common"},
+        {"name": "Pep Guardiola", "aliases": ["pep", "guardiola"], "tier": "common"},
+        {"name": "Jurgen Klopp", "aliases": ["kloppo", "klopp"], "tier": "common"},
+        {"name": "Arsene Wenger", "aliases": ["wenger"], "tier": "common"},
+        {"name": "Jose Mourinho", "aliases": ["mourinho", "the special one"], "tier": "common"},
+        {"name": "Carlo Ancelotti", "aliases": ["carletto", "ancelotti"], "tier": "uncommon"},
+        {"name": "Claudio Ranieri", "aliases": ["ranieri"], "tier": "uncommon"},
+        {"name": "Antonio Conte", "aliases": ["conte"], "tier": "uncommon"},
+        {"name": "Arne Slot", "aliases": ["slot"], "tier": "uncommon"},
+        {"name": "Roberto Mancini", "aliases": ["mancini"], "tier": "rare"},
+        {"name": "Manuel Pellegrini", "aliases": ["pellegrini"], "tier": "rare"},
+        {"name": "Kenny Dalglish", "aliases": ["king kenny", "dalglish"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a player who played for both Real Madrid and Barcelona",
+      "answers": [
+        {"name": "Luis Figo", "aliases": ["figo"], "tier": "common"},
+        {"name": "Ronaldo Nazario", "aliases": ["ronaldo", "r9", "brazilian ronaldo", "nazario"], "tier": "common"},
+        {"name": "Luis Enrique", "aliases": ["enrique"], "tier": "uncommon"},
+        {"name": "Samuel Eto'o", "aliases": ["etoo", "eto o"], "tier": "uncommon"},
+        {"name": "Michael Laudrup", "aliases": ["laudrup"], "tier": "uncommon"},
+        {"name": "Javier Saviola", "aliases": ["el conejo", "saviola"], "tier": "rare"},
+        {"name": "Gheorghe Hagi", "aliases": ["hagi"], "tier": "rare"},
+        {"name": "Bernd Schuster", "aliases": ["schuster"], "tier": "rare"},
+        {"name": "Robert Prosinecki", "aliases": ["prosinecki"], "tier": "deepcut"},
+        {"name": "Alfonso Perez", "aliases": ["alfonso", "perez"], "tier": "deepcut"},
+        {"name": "Albert Celades", "aliases": ["celades"], "tier": "deepcut"},
+        {"name": "Luis Milla", "aliases": ["milla"], "tier": "deepcut"},
+        {"name": "Ricardo Zamora", "aliases": ["zamora"], "tier": "deepcut"},
+        {"name": "Josep Samitier", "aliases": ["pepe samitier", "samitier"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name an African nation that has qualified for a men's World Cup",
+      "answers": [
+        {"name": "Morocco", "aliases": [], "tier": "common"},
+        {"name": "Senegal", "aliases": [], "tier": "common"},
+        {"name": "Nigeria", "aliases": [], "tier": "common"},
+        {"name": "Ghana", "aliases": [], "tier": "common"},
+        {"name": "Cameroon", "aliases": [], "tier": "common"},
+        {"name": "Egypt", "aliases": [], "tier": "uncommon"},
+        {"name": "Ivory Coast", "aliases": ["cote d'ivoire"], "tier": "uncommon"},
+        {"name": "Algeria", "aliases": [], "tier": "uncommon"},
+        {"name": "Tunisia", "aliases": [], "tier": "uncommon"},
+        {"name": "South Africa", "aliases": ["bafana bafana"], "tier": "uncommon"},
+        {"name": "Cape Verde", "aliases": ["cabo verde"], "tier": "rare"},
+        {"name": "Togo", "aliases": [], "tier": "deepcut"},
+        {"name": "Angola", "aliases": [], "tier": "deepcut"},
+        {"name": "Zaire", "aliases": ["dr congo", "drc", "democratic republic of congo", "congo dr"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a men's World Cup Golden Boot winner (1982–2022)",
+      "answers": [
+        {"name": "Kylian Mbappe", "aliases": ["mbappe"], "tier": "common"},
+        {"name": "Harry Kane", "aliases": ["kane"], "tier": "common"},
+        {"name": "Ronaldo Nazario", "aliases": ["ronaldo", "r9", "brazilian ronaldo", "nazario"], "tier": "common"},
+        {"name": "James Rodriguez", "aliases": ["james", "rodriguez"], "tier": "uncommon"},
+        {"name": "Thomas Muller", "aliases": ["mueller", "muller"], "tier": "uncommon"},
+        {"name": "Miroslav Klose", "aliases": ["klose"], "tier": "uncommon"},
+        {"name": "Gary Lineker", "aliases": ["lineker"], "tier": "rare"},
+        {"name": "Davor Suker", "aliases": ["suker"], "tier": "rare"},
+        {"name": "Paolo Rossi", "aliases": ["rossi"], "tier": "rare"},
+        {"name": "Salvatore Schillaci", "aliases": ["toto schillaci", "schillaci"], "tier": "deepcut"},
+        {"name": "Hristo Stoichkov", "aliases": ["stoichkov"], "tier": "deepcut"},
+        {"name": "Oleg Salenko", "aliases": ["salenko"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a player who has played for India's men's national football team",
+      "answers": [
+        {"name": "Sunil Chhetri", "aliases": ["chhetri", "captain fantastic"], "tier": "common"},
+        {"name": "Bhaichung Bhutia", "aliases": ["baichung bhutia", "bhutia", "sikkimese sniper"], "tier": "common"},
+        {"name": "Gurpreet Singh Sandhu", "aliases": ["gurpreet", "sandhu"], "tier": "uncommon"},
+        {"name": "Sandesh Jhingan", "aliases": ["jhingan"], "tier": "uncommon"},
+        {"name": "IM Vijayan", "aliases": ["i m vijayan", "vijayan"], "tier": "uncommon"},
+        {"name": "Lallianzuala Chhangte", "aliases": ["chhangte"], "tier": "uncommon"},
+        {"name": "Sahal Abdul Samad", "aliases": ["sahal", "samad"], "tier": "uncommon"},
+        {"name": "Anirudh Thapa", "aliases": ["thapa"], "tier": "rare"},
+        {"name": "Udanta Singh", "aliases": ["udanta"], "tier": "rare"},
+        {"name": "Jeje Lalpekhlua", "aliases": ["jeje", "lalpekhlua"], "tier": "rare"},
+        {"name": "Subrata Pal", "aliases": [], "tier": "rare"},
+        {"name": "Liston Colaco", "aliases": ["liston", "colaco"], "tier": "rare"},
+        {"name": "Ashique Kuruniyan", "aliases": ["ashique", "kuruniyan"], "tier": "rare"},
+        {"name": "Manvir Singh", "aliases": ["manvir"], "tier": "rare"},
+        {"name": "Brandon Fernandes", "aliases": ["fernandes"], "tier": "rare"},
+        {"name": "Pritam Kotal", "aliases": ["kotal"], "tier": "rare"},
+        {"name": "Rahul Bheke", "aliases": ["bheke"], "tier": "rare"},
+        {"name": "Akash Mishra", "aliases": ["mishra"], "tier": "rare"},
+        {"name": "Subhasish Bose", "aliases": ["bose"], "tier": "rare"},
+        {"name": "Amrinder Singh", "aliases": ["amrinder"], "tier": "rare"},
+        {"name": "Climax Lawrence", "aliases": ["lawrence"], "tier": "deepcut"},
+        {"name": "Steven Dias", "aliases": ["dias"], "tier": "deepcut"},
+        {"name": "Renedy Singh", "aliases": ["renedy"], "tier": "deepcut"},
+        {"name": "Gouramangi Singh", "aliases": ["gouramangi"], "tier": "deepcut"},
+        {"name": "Syed Rahim Nabi", "aliases": ["nabi"], "tier": "deepcut"},
+        {"name": "Mahesh Gawli", "aliases": ["gawli"], "tier": "deepcut"},
+        {"name": "Shanmugam Venkatesh", "aliases": ["venkatesh"], "tier": "deepcut"},
+        {"name": "Robin Singh", "aliases": ["robin"], "tier": "deepcut"},
+        {"name": "Chuni Goswami", "aliases": ["goswami"], "tier": "deepcut"},
+        {"name": "PK Banerjee", "aliases": ["p k banerjee", "pradip kumar banerjee", "banerjee"], "tier": "deepcut"},
+        {"name": "Tulsidas Balaram", "aliases": ["balaram"], "tier": "deepcut"},
+        {"name": "Nikhil Poojary", "aliases": ["poojary"], "tier": "deepcut"},
+        {"name": "Sailen Manna", "aliases": ["manna"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a club that won Serie A (2000–2025)",
+      "ignore": ["fc", "the", "ssc", "as", "ss"],
+      "answers": [
+        {"name": "Juventus", "aliases": ["juve"], "tier": "common"},
+        {"name": "Inter Milan", "aliases": ["inter", "internazionale"], "tier": "common"},
+        {"name": "AC Milan", "aliases": ["milan"], "tier": "common"},
+        {"name": "Napoli", "aliases": [], "tier": "uncommon"},
+        {"name": "Roma", "aliases": ["as roma"], "tier": "rare"},
+        {"name": "Lazio", "aliases": ["ss lazio"], "tier": "legendary"}
+      ]
+    }
+  ]
+}

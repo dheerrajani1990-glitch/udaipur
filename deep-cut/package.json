@@ -1,0 +1,21 @@
+{
+  "name": "deep-cut",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Deep Cut — a daily trivia game where the rarest valid answer wins.",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate && vite build",
+    "preview": "vite preview",
+    "validate": "node scripts/validate-data.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.0",
+    "@fontsource-variable/jetbrains-mono": "^5.2.0"
+  }
+}

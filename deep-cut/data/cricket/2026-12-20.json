@@ -1,0 +1,158 @@
+{
+  "category": "cricket",
+  "date": "2026-12-20",
+  "prompts": [
+    {
+      "text": "Name a bowler with 500+ Test wickets",
+      "answers": [
+        {"name": "Muttiah Muralitharan", "aliases": ["murali", "muralidaran", "muralitharan"], "tier": "common"},
+        {"name": "Shane Warne", "aliases": ["warnie", "warne"], "tier": "common"},
+        {"name": "James Anderson", "aliases": ["jimmy anderson", "jimmy", "anderson"], "tier": "common"},
+        {"name": "Anil Kumble", "aliases": ["jumbo", "kumble"], "tier": "common"},
+        {"name": "Stuart Broad", "aliases": ["broady", "broad"], "tier": "uncommon"},
+        {"name": "Glenn McGrath", "aliases": ["pigeon", "mcgrath"], "tier": "uncommon"},
+        {"name": "Ravichandran Ashwin", "aliases": ["r ashwin", "ash", "ravi ashwin", "ashwin"], "tier": "uncommon"},
+        {"name": "Nathan Lyon", "aliases": ["gary lyon", "garry lyon", "lyon"], "tier": "rare"},
+        {"name": "Courtney Walsh", "aliases": ["walsh"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name an IPL team (past or present)",
+      "answers": [
+        {"name": "Chennai Super Kings", "aliases": ["csk", "chennai"], "tier": "common"},
+        {"name": "Mumbai Indians", "aliases": ["mi", "mumbai"], "tier": "common"},
+        {"name": "Royal Challengers Bengaluru", "aliases": ["rcb", "royal challengers bangalore", "royal challengers", "bangalore", "bengaluru"], "tier": "common"},
+        {"name": "Kolkata Knight Riders", "aliases": ["kkr", "kolkata", "knight riders"], "tier": "common"},
+        {"name": "Sunrisers Hyderabad", "aliases": ["srh", "sunrisers", "hyderabad"], "tier": "uncommon"},
+        {"name": "Rajasthan Royals", "aliases": ["rr", "rajasthan"], "tier": "uncommon"},
+        {"name": "Delhi Capitals", "aliases": ["dc", "delhi"], "tier": "uncommon"},
+        {"name": "Punjab Kings", "aliases": ["pbks", "kings xi punjab", "kxip", "punjab", "kings 11 punjab"], "tier": "uncommon"},
+        {"name": "Lucknow Super Giants", "aliases": ["lsg", "lucknow"], "tier": "rare"},
+        {"name": "Gujarat Titans", "aliases": ["gt", "gujarat"], "tier": "rare"},
+        {"name": "Delhi Daredevils", "aliases": ["dd", "daredevils"], "tier": "rare"},
+        {"name": "Deccan Chargers", "aliases": ["deccan", "chargers"], "tier": "deepcut"},
+        {"name": "Pune Warriors India", "aliases": ["pune warriors", "pwi"], "tier": "deepcut"},
+        {"name": "Rising Pune Supergiant", "aliases": ["rising pune supergiants", "rps", "rpsg", "pune supergiant", "pune supergiants"], "tier": "deepcut"},
+        {"name": "Gujarat Lions", "aliases": ["gl"], "tier": "deepcut"},
+        {"name": "Kochi Tuskers Kerala", "aliases": ["kochi tuskers", "kochi", "ktk", "tuskers"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a player who has captained India in a men's Test",
+      "answers": [
+        {"name": "MS Dhoni", "aliases": ["dhoni", "mahi", "msd", "mahendra singh dhoni"], "tier": "common"},
+        {"name": "Virat Kohli", "aliases": ["kohli", "virat"], "tier": "common"},
+        {"name": "Sourav Ganguly", "aliases": ["ganguly", "dada", "sourav"], "tier": "common"},
+        {"name": "Rohit Sharma", "aliases": ["rohit", "hitman"], "tier": "common"},
+        {"name": "Rahul Dravid", "aliases": ["dravid"], "tier": "uncommon"},
+        {"name": "Sachin Tendulkar", "aliases": ["sachin", "tendulkar"], "tier": "uncommon"},
+        {"name": "Shubman Gill", "aliases": ["gill", "shubman"], "tier": "uncommon"},
+        {"name": "Kapil Dev", "aliases": ["kapil", "kapil dev nikhanj"], "tier": "uncommon"},
+        {"name": "Sunil Gavaskar", "aliases": ["gavaskar", "sunny", "sunny gavaskar"], "tier": "uncommon"},
+        {"name": "Mohammad Azharuddin", "aliases": ["azhar", "azharuddin"], "tier": "uncommon"},
+        {"name": "Ajinkya Rahane", "aliases": ["rahane", "jinks"], "tier": "uncommon"},
+        {"name": "Anil Kumble", "aliases": ["kumble"], "tier": "rare"},
+        {"name": "Virender Sehwag", "aliases": ["sehwag", "viru"], "tier": "rare"},
+        {"name": "Jasprit Bumrah", "aliases": ["bumrah", "boom"], "tier": "rare"},
+        {"name": "KL Rahul", "aliases": ["kl", "lokesh rahul", "rahul"], "tier": "rare"},
+        {"name": "Rishabh Pant", "aliases": ["pant"], "tier": "rare"},
+        {"name": "Mansoor Ali Khan Pataudi", "aliases": ["tiger pataudi", "mak pataudi", "pataudi", "nawab pataudi", "mansur ali khan pataudi"], "tier": "rare"},
+        {"name": "Bishan Singh Bedi", "aliases": ["bishan bedi", "bedi"], "tier": "rare"},
+        {"name": "Ravi Shastri", "aliases": ["shastri"], "tier": "deepcut"},
+        {"name": "Dilip Vengsarkar", "aliases": ["vengsarkar", "colonel"], "tier": "deepcut"},
+        {"name": "Krishnamachari Srikkanth", "aliases": ["srikkanth", "srikanth", "cheeka"], "tier": "deepcut"},
+        {"name": "Gundappa Viswanath", "aliases": ["vishy", "viswanath", "gr viswanath"], "tier": "deepcut"},
+        {"name": "Srinivas Venkataraghavan", "aliases": ["venkat", "venkataraghavan"], "tier": "deepcut"},
+        {"name": "Ajit Wadekar", "aliases": ["wadekar"], "tier": "deepcut"},
+        {"name": "Lala Amarnath", "aliases": ["amarnath"], "tier": "deepcut"},
+        {"name": "Vijay Hazare", "aliases": ["hazare"], "tier": "deepcut"},
+        {"name": "Nari Contractor", "aliases": ["contractor"], "tier": "deepcut"},
+        {"name": "Polly Umrigar", "aliases": ["umrigar"], "tier": "deepcut"},
+        {"name": "Vinoo Mankad", "aliases": ["mankad"], "tier": "deepcut"},
+        {"name": "Chandu Borde", "aliases": ["borde"], "tier": "deepcut"},
+        {"name": "CK Nayudu", "aliases": ["nayudu", "c k nayudu"], "tier": "deepcut"},
+        {"name": "Iftikhar Ali Khan Pataudi", "aliases": ["senior pataudi"], "tier": "deepcut"},
+        {"name": "Ghulam Ahmed", "aliases": [], "tier": "deepcut"},
+        {"name": "Pankaj Roy", "aliases": [], "tier": "deepcut"},
+        {"name": "Datta Gaekwad", "aliases": ["gaekwad"], "tier": "deepcut"},
+        {"name": "Hemu Adhikari", "aliases": ["adhikari"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a country that has won the men's ODI World Cup",
+      "answers": [
+        {"name": "Australia", "aliases": ["aus", "aussies"], "tier": "common"},
+        {"name": "India", "aliases": ["ind"], "tier": "common"},
+        {"name": "England", "aliases": ["eng"], "tier": "uncommon"},
+        {"name": "West Indies", "aliases": ["windies", "wi"], "tier": "uncommon"},
+        {"name": "Pakistan", "aliases": ["pak"], "tier": "rare"},
+        {"name": "Sri Lanka", "aliases": ["srilanka", "sl", "lanka"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a batter with 10,000+ men's ODI runs",
+      "answers": [
+        {"name": "Sachin Tendulkar", "aliases": ["sachin", "tendulkar"], "tier": "common"},
+        {"name": "Virat Kohli", "aliases": ["virat", "kohli"], "tier": "common"},
+        {"name": "Rohit Sharma", "aliases": ["rohit", "hitman"], "tier": "common"},
+        {"name": "Ricky Ponting", "aliases": ["punter", "ponting"], "tier": "uncommon"},
+        {"name": "Sourav Ganguly", "aliases": ["dada", "ganguly"], "tier": "uncommon"},
+        {"name": "MS Dhoni", "aliases": ["dhoni", "mahi", "msd"], "tier": "uncommon"},
+        {"name": "Kumar Sangakkara", "aliases": ["sanga", "sangakkara"], "tier": "uncommon"},
+        {"name": "Rahul Dravid", "aliases": ["dravid"], "tier": "uncommon"},
+        {"name": "Sanath Jayasuriya", "aliases": ["jayasuriya"], "tier": "rare"},
+        {"name": "Brian Lara", "aliases": ["lara"], "tier": "rare"},
+        {"name": "Jacques Kallis", "aliases": ["kallis"], "tier": "rare"},
+        {"name": "Chris Gayle", "aliases": ["universe boss", "gayle"], "tier": "rare"},
+        {"name": "Mahela Jayawardene", "aliases": ["mahela", "jayawardene"], "tier": "rare"},
+        {"name": "Inzamam-ul-Haq", "aliases": ["inzamam", "inzi"], "tier": "deepcut"},
+        {"name": "Tillakaratne Dilshan", "aliases": ["dilshan", "tm dilshan"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a city that hosted an IPL final (2008–2025)",
+      "answers": [
+        {"name": "Mumbai", "aliases": ["bombay", "navi mumbai"], "tier": "common"},
+        {"name": "Kolkata", "aliases": ["calcutta"], "tier": "common"},
+        {"name": "Ahmedabad", "aliases": ["amdavad", "motera"], "tier": "common"},
+        {"name": "Chennai", "aliases": ["madras"], "tier": "uncommon"},
+        {"name": "Bengaluru", "aliases": ["bangalore", "bengalore"], "tier": "uncommon"},
+        {"name": "Hyderabad", "aliases": [], "tier": "rare"},
+        {"name": "Dubai", "aliases": [], "tier": "rare"},
+        {"name": "Johannesburg", "aliases": ["joburg", "jozi", "jo burg"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a Pakistani fast bowler",
+      "answers": [
+        {"name": "Wasim Akram", "aliases": ["wasim", "akram"], "tier": "common"},
+        {"name": "Shoaib Akhtar", "aliases": ["rawalpindi express", "akhtar"], "tier": "common"},
+        {"name": "Waqar Younis", "aliases": ["waqar", "younis"], "tier": "common"},
+        {"name": "Shaheen Shah Afridi", "aliases": ["shaheen", "shaheen afridi", "afridi"], "tier": "common"},
+        {"name": "Imran Khan", "aliases": ["imran"], "tier": "uncommon"},
+        {"name": "Mohammad Amir", "aliases": ["amir", "aamer", "mohammad aamer"], "tier": "uncommon"},
+        {"name": "Naseem Shah", "aliases": ["naseem", "shah"], "tier": "uncommon"},
+        {"name": "Haris Rauf", "aliases": ["haris", "rauf"], "tier": "uncommon"},
+        {"name": "Mohammad Asif", "aliases": ["asif"], "tier": "rare"},
+        {"name": "Umar Gul", "aliases": [], "tier": "rare"},
+        {"name": "Wahab Riaz", "aliases": ["wahab", "riaz"], "tier": "rare"},
+        {"name": "Hasan Ali", "aliases": [], "tier": "rare"},
+        {"name": "Abdul Razzaq", "aliases": ["razzaq"], "tier": "rare"},
+        {"name": "Sohail Tanvir", "aliases": ["tanvir"], "tier": "rare"},
+        {"name": "Mohammad Sami", "aliases": ["sami"], "tier": "rare"},
+        {"name": "Mohammad Abbas", "aliases": ["abbas"], "tier": "rare"},
+        {"name": "Mohammad Irfan", "aliases": ["irfan"], "tier": "rare"},
+        {"name": "Aaqib Javed", "aliases": ["aqib javed", "javed"], "tier": "rare"},
+        {"name": "Azhar Mahmood", "aliases": [], "tier": "rare"},
+        {"name": "Sarfraz Nawaz", "aliases": ["nawaz"], "tier": "deepcut"},
+        {"name": "Fazal Mahmood", "aliases": [], "tier": "deepcut"},
+        {"name": "Junaid Khan", "aliases": [], "tier": "deepcut"},
+        {"name": "Rana Naved-ul-Hasan", "aliases": ["rana naved", "hasan"], "tier": "deepcut"},
+        {"name": "Shabbir Ahmed", "aliases": [], "tier": "deepcut"},
+        {"name": "Ata-ur-Rehman", "aliases": ["rehman"], "tier": "deepcut"},
+        {"name": "Mohammad Hasnain", "aliases": ["hasnain"], "tier": "deepcut"},
+        {"name": "Mohammad Zahid", "aliases": ["zahid"], "tier": "legendary"}
+      ]
+    }
+  ]
+}

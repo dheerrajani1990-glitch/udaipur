@@ -1,0 +1,25 @@
+{
+  "categories": [
+    {
+      "id": "cricket",
+      "name": "Cricket",
+      "emoji": "🏏",
+      "accent": "#3DDCFF",
+      "tagline": "Willow, leather & deep trivia"
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "emoji": "⚽",
+      "accent": "#FF4F8B",
+      "tagline": "Ninety minutes of obscure"
+    },
+    {
+      "id": "desi-food",
+      "name": "Desi Food",
+      "emoji": "🍛",
+      "accent": "#FFB224",
+      "tagline": "From tadka to the deep end"
+    }
+  ]
+}

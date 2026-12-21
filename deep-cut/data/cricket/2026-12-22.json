@@ -1,0 +1,155 @@
+{
+  "category": "cricket",
+  "date": "2026-12-22",
+  "prompts": [
+    {
+      "text": "Name an Indian wicketkeeper (men's international)",
+      "answers": [
+        {"name": "MS Dhoni", "aliases": ["dhoni", "mahi", "msd", "mahendra singh dhoni"], "tier": "common"},
+        {"name": "Rishabh Pant", "aliases": ["rishabh", "pant"], "tier": "common"},
+        {"name": "Dinesh Karthik", "aliases": ["dk", "karthik"], "tier": "uncommon"},
+        {"name": "KL Rahul", "aliases": ["kl", "lokesh rahul", "rahul"], "tier": "uncommon"},
+        {"name": "Sanju Samson", "aliases": ["sanju", "samson"], "tier": "uncommon"},
+        {"name": "Wriddhiman Saha", "aliases": ["wriddhi", "saha"], "tier": "uncommon"},
+        {"name": "Ishan Kishan", "aliases": ["ishan", "kishan"], "tier": "uncommon"},
+        {"name": "Parthiv Patel", "aliases": ["parthiv"], "tier": "rare"},
+        {"name": "Rahul Dravid", "aliases": ["dravid"], "tier": "rare"},
+        {"name": "Syed Kirmani", "aliases": ["kiri", "kirmani"], "tier": "rare"},
+        {"name": "Kiran More", "aliases": ["more"], "tier": "rare"},
+        {"name": "Nayan Mongia", "aliases": ["mongia"], "tier": "rare"},
+        {"name": "Dhruv Jurel", "aliases": ["jurel"], "tier": "rare"},
+        {"name": "KS Bharat", "aliases": ["srikar bharat", "kona srikar bharat", "bharat"], "tier": "deepcut"},
+        {"name": "Farokh Engineer", "aliases": ["engineer"], "tier": "deepcut"},
+        {"name": "Jitesh Sharma", "aliases": ["jitesh"], "tier": "deepcut"},
+        {"name": "Naman Ojha", "aliases": ["ojha"], "tier": "deepcut"},
+        {"name": "Deep Dasgupta", "aliases": ["dasgupta"], "tier": "deepcut"},
+        {"name": "Ajay Ratra", "aliases": ["ratra"], "tier": "deepcut"},
+        {"name": "Saba Karim", "aliases": ["karim"], "tier": "deepcut"},
+        {"name": "Vijay Dahiya", "aliases": ["dahiya"], "tier": "deepcut"},
+        {"name": "Sameer Dighe", "aliases": ["dighe"], "tier": "deepcut"},
+        {"name": "Sadanand Viswanath", "aliases": ["viswanath"], "tier": "deepcut"},
+        {"name": "Chandrakant Pandit", "aliases": ["pandit"], "tier": "deepcut"},
+        {"name": "Budhi Kunderan", "aliases": ["kunderan"], "tier": "deepcut"},
+        {"name": "Naren Tamhane", "aliases": ["tamhane"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a player who has played 100+ men's Tests for India (up to 2025)",
+      "answers": [
+        {"name": "Sachin Tendulkar", "aliases": ["sachin", "tendulkar"], "tier": "common"},
+        {"name": "Virat Kohli", "aliases": ["virat", "kohli"], "tier": "common"},
+        {"name": "Rahul Dravid", "aliases": ["dravid"], "tier": "common"},
+        {"name": "Sourav Ganguly", "aliases": ["dada", "ganguly"], "tier": "uncommon"},
+        {"name": "VVS Laxman", "aliases": ["laxman", "very very special"], "tier": "uncommon"},
+        {"name": "Anil Kumble", "aliases": ["kumble"], "tier": "uncommon"},
+        {"name": "Kapil Dev", "aliases": ["kapil"], "tier": "uncommon"},
+        {"name": "Sunil Gavaskar", "aliases": ["sunny", "gavaskar"], "tier": "uncommon"},
+        {"name": "Virender Sehwag", "aliases": ["viru", "sehwag"], "tier": "uncommon"},
+        {"name": "Harbhajan Singh", "aliases": ["bhajji", "harbhajan"], "tier": "rare"},
+        {"name": "Ravichandran Ashwin", "aliases": ["ashwin", "r ashwin"], "tier": "rare"},
+        {"name": "Cheteshwar Pujara", "aliases": ["pujara", "puji"], "tier": "rare"},
+        {"name": "Ishant Sharma", "aliases": ["ishant", "lambu"], "tier": "deepcut"},
+        {"name": "Dilip Vengsarkar", "aliases": ["colonel", "vengsarkar"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name an England men's Test captain since 2000",
+      "answers": [
+        {"name": "Joe Root", "aliases": ["rooty", "root"], "tier": "common"},
+        {"name": "Ben Stokes", "aliases": ["stokesy", "stokes"], "tier": "common"},
+        {"name": "Alastair Cook", "aliases": ["cooky", "cook"], "tier": "common"},
+        {"name": "Michael Vaughan", "aliases": ["vaughany", "vaughan"], "tier": "uncommon"},
+        {"name": "Andrew Strauss", "aliases": ["straussy", "strauss"], "tier": "uncommon"},
+        {"name": "Andrew Flintoff", "aliases": ["freddie", "freddie flintoff", "flintoff"], "tier": "uncommon"},
+        {"name": "Kevin Pietersen", "aliases": ["kp", "pietersen"], "tier": "uncommon"},
+        {"name": "Nasser Hussain", "aliases": ["nasser", "hussain"], "tier": "rare"},
+        {"name": "Ollie Pope", "aliases": ["popey", "pope"], "tier": "rare"},
+        {"name": "Mike Atherton", "aliases": ["michael atherton", "athers", "atherton"], "tier": "deepcut"},
+        {"name": "Marcus Trescothick", "aliases": ["tres", "banger", "trescothick"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name an Indian spinner with 100+ men's Test wickets",
+      "answers": [
+        {"name": "Anil Kumble", "aliases": ["jumbo", "kumble"], "tier": "common"},
+        {"name": "Ravichandran Ashwin", "aliases": ["ashwin", "r ashwin"], "tier": "common"},
+        {"name": "Harbhajan Singh", "aliases": ["bhajji", "harbhajan"], "tier": "common"},
+        {"name": "Ravindra Jadeja", "aliases": ["jaddu", "jadeja", "sir jadeja"], "tier": "uncommon"},
+        {"name": "Bishan Singh Bedi", "aliases": ["bishan bedi", "bedi"], "tier": "rare"},
+        {"name": "Bhagwath Chandrasekhar", "aliases": ["chandra", "bs chandrasekhar", "chandrasekhar"], "tier": "rare"},
+        {"name": "Erapalli Prasanna", "aliases": ["prasanna", "ea prasanna"], "tier": "rare"},
+        {"name": "Srinivas Venkataraghavan", "aliases": ["venkat", "venkataraghavan"], "tier": "rare"},
+        {"name": "Vinoo Mankad", "aliases": ["mankad"], "tier": "deepcut"},
+        {"name": "Ravi Shastri", "aliases": ["shastri"], "tier": "deepcut"},
+        {"name": "Subhash Gupte", "aliases": ["gupte"], "tier": "deepcut"},
+        {"name": "Dilip Doshi", "aliases": ["doshi"], "tier": "deepcut"},
+        {"name": "Pragyan Ojha", "aliases": ["ojha"], "tier": "deepcut"},
+        {"name": "Shivlal Yadav", "aliases": [], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name an Indian batter who scored a men's Test double century (up to 2025)",
+      "answers": [
+        {"name": "Virat Kohli", "aliases": ["virat", "kohli"], "tier": "common"},
+        {"name": "Sachin Tendulkar", "aliases": ["sachin", "tendulkar"], "tier": "common"},
+        {"name": "Virender Sehwag", "aliases": ["viru", "sehwag"], "tier": "common"},
+        {"name": "Rohit Sharma", "aliases": ["rohit"], "tier": "common"},
+        {"name": "Rahul Dravid", "aliases": ["dravid"], "tier": "uncommon"},
+        {"name": "VVS Laxman", "aliases": ["laxman"], "tier": "uncommon"},
+        {"name": "Sunil Gavaskar", "aliases": ["sunny", "gavaskar"], "tier": "uncommon"},
+        {"name": "Yashasvi Jaiswal", "aliases": ["jaiswal", "jaisu"], "tier": "uncommon"},
+        {"name": "Shubman Gill", "aliases": ["gill", "shubman"], "tier": "uncommon"},
+        {"name": "Karun Nair", "aliases": ["nair"], "tier": "uncommon"},
+        {"name": "Cheteshwar Pujara", "aliases": ["pujara"], "tier": "uncommon"},
+        {"name": "Sourav Ganguly", "aliases": ["dada", "ganguly"], "tier": "uncommon"},
+        {"name": "Gautam Gambhir", "aliases": ["gauti", "gambhir"], "tier": "rare"},
+        {"name": "Mayank Agarwal", "aliases": ["agarwal"], "tier": "rare"},
+        {"name": "Wasim Jaffer", "aliases": ["jaffer"], "tier": "rare"},
+        {"name": "MS Dhoni", "aliases": ["dhoni", "mahi", "msd"], "tier": "rare"},
+        {"name": "Vinod Kambli", "aliases": ["kambli"], "tier": "rare"},
+        {"name": "Vinoo Mankad", "aliases": ["mankad"], "tier": "deepcut"},
+        {"name": "Polly Umrigar", "aliases": ["umrigar"], "tier": "deepcut"},
+        {"name": "Gundappa Viswanath", "aliases": ["gr viswanath", "vishy", "viswanath"], "tier": "deepcut"},
+        {"name": "Navjot Singh Sidhu", "aliases": ["sidhu", "sixer sidhu"], "tier": "deepcut"},
+        {"name": "Sanjay Manjrekar", "aliases": ["manjrekar"], "tier": "deepcut"},
+        {"name": "Ravi Shastri", "aliases": ["shastri"], "tier": "deepcut"},
+        {"name": "Mansoor Ali Khan Pataudi", "aliases": ["tiger pataudi", "pataudi"], "tier": "deepcut"},
+        {"name": "Anshuman Gaekwad", "aliases": ["gaekwad"], "tier": "deepcut"},
+        {"name": "Dilip Sardesai", "aliases": ["sardesai"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a full-member Test-playing nation",
+      "answers": [
+        {"name": "Australia", "aliases": ["aus"], "tier": "common"},
+        {"name": "England", "aliases": ["eng"], "tier": "common"},
+        {"name": "India", "aliases": ["ind"], "tier": "common"},
+        {"name": "Pakistan", "aliases": ["pak"], "tier": "common"},
+        {"name": "South Africa", "aliases": ["sa", "rsa", "proteas"], "tier": "uncommon"},
+        {"name": "New Zealand", "aliases": ["nz", "black caps"], "tier": "uncommon"},
+        {"name": "Sri Lanka", "aliases": ["lanka"], "tier": "uncommon"},
+        {"name": "West Indies", "aliases": ["windies"], "tier": "uncommon"},
+        {"name": "Bangladesh", "aliases": ["ban", "tigers"], "tier": "rare"},
+        {"name": "Zimbabwe", "aliases": ["zim"], "tier": "rare"},
+        {"name": "Afghanistan", "aliases": ["afg"], "tier": "deepcut"},
+        {"name": "Ireland", "aliases": ["ire"], "tier": "legendary"}
+      ]
+    },
+    {
+      "text": "Name a way a batter can be dismissed",
+      "answers": [
+        {"name": "Bowled", "aliases": ["clean bowled"], "tier": "common"},
+        {"name": "Caught", "aliases": ["caught out", "caught behind", "caught and bowled", "c and b"], "tier": "common"},
+        {"name": "LBW", "aliases": ["leg before wicket", "leg before", "l b w"], "tier": "common"},
+        {"name": "Run out", "aliases": ["runout", "mankad", "mankaded", "mankading"], "tier": "common"},
+        {"name": "Stumped", "aliases": ["stumping"], "tier": "uncommon"},
+        {"name": "Hit wicket", "aliases": [], "tier": "rare"},
+        {"name": "Timed out", "aliases": ["timed"], "tier": "deepcut"},
+        {"name": "Obstructing the field", "aliases": ["obstruction", "obstructing", "obstructing the fielder"], "tier": "deepcut"},
+        {"name": "Handled the ball", "aliases": ["handling the ball"], "tier": "deepcut"},
+        {"name": "Retired out", "aliases": [], "tier": "deepcut"},
+        {"name": "Hit the ball twice", "aliases": ["double hit", "hit twice"], "tier": "legendary"}
+      ]
+    }
+  ]
+}
